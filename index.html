@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MangaDex — Homepage Clone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <!-- Mobile Backdrop -->
+    <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
+
+    <!-- Left Collapsible Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="sidebar-header">
+        <a href="#top" class="brand-link" aria-label="MangaDex Home">
+          <svg class="brand-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M6 12L14 5L20 11L26 5L34 12V28L20 36L6 28V12Z" fill="#FF6740" />
+            <path d="M12 16.5L17.5 20.5L12 24.5V16.5Z" fill="#FFFFFF" />
+            <path d="M28 16.5L22.5 20.5L28 24.5V16.5Z" fill="#FFFFFF" />
+            <circle cx="20" cy="25.5" r="2" fill="#FFFFFF" />
+          </svg>
+          <span class="brand-wordmark">MangaDex</span>
+        </a>
+        <button class="icon-btn sidebar-close-btn" id="sidebarCloseBtn" title="Collapse sidebar" aria-label="Collapse sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#top" class="nav-item active" data-nav="home">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z" />
+          </svg>
+          <span>Home</span>
+        </a>
+
+        <div class="nav-group">
+          <div class="nav-group-title">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+            </svg>
+            <span>Follows</span>
+          </div>
+          <a href="#latest-updates" class="nav-subitem">Updates</a>
+          <a href="#library" class="nav-subitem" id="navLibraryLink">
+            <span>Library</span>
+            <span class="nav-badge" id="libraryCountBadge">0</span>
+          </a>
+          <a href="#seasonal" class="nav-subitem">MDLists</a>
+          <a href="#latest-updates" class="nav-subitem">My Groups</a>
+          <a href="#recently-added" class="nav-subitem">Reading History</a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <span>Titles</span>
+          </div>
+          <a href="#search" class="nav-subitem" id="navAdvancedSearch">Advanced Search</a>
+          <a href="#recently-added" class="nav-subitem">Recently Added</a>
+          <a href="#latest-updates" class="nav-subitem">Latest Updates</a>
+          <a href="#random" class="nav-subitem" id="navRandomTitle">Random</a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+            <span>Community</span>
+          </div>
+          <a href="#community" class="nav-subitem">Forums</a>
+          <a href="#community" class="nav-subitem">Groups</a>
+          <a href="#community" class="nav-subitem">Users</a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+            <span>MangaDex</span>
+          </div>
+          <a href="#about" class="nav-subitem">Site Rules</a>
+          <a href="#about" class="nav-subitem">Announcements</a>
+          <a href="#about" class="nav-subitem">About Us</a>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="social-links" aria-label="Social links">
+          <a href="#discord" class="social-btn" title="Discord" aria-label="Discord">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.27 5.33C17.94 4.71 16.5 4.26 15 4a.09.09 0 0 0-.07.03c-.18.33-.39.76-.53 1.09a16.09 16.09 0 0 0-4.8 0c-.14-.34-.35-.76-.54-1.09-.01-.02-.04-.03-.07-.03-1.5.26-2.93.71-4.27 1.33-.01 0-.02.01-.03.02-2.72 4.07-3.47 8.03-3.1 11.95 0 .02.01.04.03.05 1.8 1.32 3.53 2.12 5.24 2.65.03.01.06 0 .07-.02.4-.55.76-1.13 1.07-1.74.02-.04 0-.08-.04-.09-.57-.22-1.11-.48-1.64-.78-.04-.02-.04-.08-.01-.11.11-.08.22-.17.33-.25.02-.02.05-.02.07-.01 3.44 1.57 7.15 1.57 10.55 0 .02-.01.05-.01.07.01.11.09.22.17.33.26.04.03.04.09-.01.11-.52.31-1.07.56-1.64.78-.04.01-.05.06-.04.09.32.61.68 1.19 1.07 1.74.03.01.06.02.09.01 1.72-.53 3.45-1.33 5.25-2.65.02-.01.03-.03.03-.05.44-4.53-.73-8.46-3.1-11.95-.01-.01-.02-.02-.04-.02zM8.52 14.91c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12 0 1.17-.84 2.12-1.89 2.12zm6.97 0c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12 0 1.17-.83 2.12-1.89 2.12z"/></svg>
+          </a>
+          <a href="#x" class="social-btn" title="X / Twitter" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#reddit" class="social-btn" title="Reddit" aria-label="Reddit">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm5.8 11.4a1.5 1.5 0 0 1-.4 1c0 2.3-2.5 4.2-5.4 4.2s-5.4-1.9-5.4-4.2a1.5 1.5 0 1 1 1.8-2.2 6.6 6.6 0 0 1 3.2-.9l.7-3.4a.4.4 0 0 1 .5-.3l2.4.5a1.1 1.1 0 1 1-.2.7l-2-.4-.6 2.9a6.6 6.6 0 0 1 3.3.9 1.5 1.5 0 0 1 2.1 1.2zM9.6 13a1 1 0 1 0 1 1 1 1 0 0 0-1-1zm4.8 0a1 1 0 1 0 1 1 1 1 0 0 0-1-1zm-4.5 3.1a3.8 3.8 0 0 0 4.2 0 .4.4 0 0 0-.5-.6 3 3 0 0 1-3.2 0 .4.4 0 0 0-.5.6z"/></svg>
+          </a>
+          <a href="#github" class="social-btn" title="GitHub" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+          </a>
+        </div>
+        <p class="copyright">v2026.12 · © MangaDex Clone</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="main-wrapper" id="top">
+      <!-- Top Floating / Sticky Header -->
+      <header class="topbar" id="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn sidebar-open-btn" id="sidebarOpenBtn" title="Open sidebar" aria-label="Open sidebar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <a href="#top" class="brand-link topbar-brand" aria-label="MangaDex Home">
+            <svg class="brand-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M6 12L14 5L20 11L26 5L34 12V28L20 36L6 28V12Z" fill="#FF6740" />
+              <path d="M12 16.5L17.5 20.5L12 24.5V16.5Z" fill="#FFFFFF" />
+              <path d="M28 16.5L22.5 20.5L28 24.5V16.5Z" fill="#FFFFFF" />
+              <circle cx="20" cy="25.5" r="2" fill="#FFFFFF" />
+            </svg>
+            <span class="brand-wordmark">MangaDex</span>
+          </a>
+        </div>
+
+        <div class="topbar-right">
+          <div class="search-box" id="searchBox">
+            <input
+              type="text"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search"
+              autocomplete="off"
+              aria-label="Search manga titles"
+            />
+            <span class="search-kbd">Ctrl K</span>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <div class="search-dropdown" id="searchDropdown" hidden></div>
+          </div>
+
+          <div class="profile-menu-wrap">
+            <button class="avatar-btn" id="profileBtn" aria-label="User & theme menu" aria-expanded="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </button>
+
+            <div class="profile-dropdown" id="profileDropdown" hidden>
+              <div class="profile-dropdown-header">
+                <div class="profile-avatar-lg">G</div>
+                <div>
+                  <div class="profile-name">Guest Reader</div>
+                  <div class="profile-sub">Local Session</div>
+                </div>
+              </div>
+              <div class="dropdown-divider"></div>
+              <div class="dropdown-section-label">Theme</div>
+              <div class="theme-switcher" role="radiogroup" aria-label="Select theme">
+                <button class="theme-pill active" data-theme-choice="dark">Dark</button>
+                <button class="theme-pill" data-theme-choice="light">Light</button>
+                <button class="theme-pill" data-theme-choice="slate">Slate</button>
+              </div>
+              <div class="dropdown-divider"></div>
+              <button class="dropdown-action" id="openLibraryModalBtn">
+                <span>My Library</span>
+                <span class="nav-badge" id="dropdownLibraryBadge">0</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Page Sections -->
+      <main class="page-content">
+        <!-- 1. Hero Carousel: Popular New Titles -->
+        <section class="hero-section" id="popular-new-titles" aria-label="Popular New Titles">
+          <div class="hero-backdrop" id="heroBackdrop"></div>
+          <div class="hero-gradient-overlay"></div>
+
+          <div class="hero-inner container">
+            <h2 class="hero-heading">Popular New Titles</h2>
+
+            <div class="hero-slide" id="heroSlide">
+              <div class="hero-cover-wrap" id="heroCoverWrap" role="button" tabindex="0" aria-label="Open title details">
+                <img id="heroCover" class="hero-cover" src="" alt="" />
+              </div>
+
+              <div class="hero-info">
+                <h1 class="hero-title" id="heroTitle"></h1>
+                <div class="hero-tags" id="heroTags"></div>
+                <p class="hero-synopsis" id="heroSynopsis"></p>
+                <div class="hero-bottom-row">
+                  <span class="hero-author" id="heroAuthor"></span>
+                  <div class="hero-controls">
+                    <span class="hero-counter" id="heroCounter">NO. 1</span>
+                    <button class="circle-arrow-btn" id="heroPrevBtn" aria-label="Previous popular title">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                      </svg>
+                    </button>
+                    <button class="circle-arrow-btn" id="heroNextBtn" aria-label="Next popular title">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-dots" id="heroDots" aria-label="Carousel pagination"></div>
+          </div>
+        </section>
+
+        <!-- 2. Latest Updates -->
+        <section class="content-section container" id="latest-updates">
+          <div class="section-header">
+            <div class="section-header-left">
+              <h2 class="section-title">Latest Updates</h2>
+              <div class="lang-filter-pills" id="langFilterPills" aria-label="Filter by language">
+                <button class="filter-pill active" data-lang="all">All</button>
+                <button class="filter-pill" data-lang="EN">EN</button>
+                <button class="filter-pill" data-lang="VI">VI</button>
+                <button class="filter-pill" data-lang="JP">JP</button>
+              </div>
+            </div>
+            <button class="section-arrow-btn" id="shuffleUpdatesBtn" title="Refresh updates" aria-label="View more latest updates">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="latest-updates-grid" id="latestUpdatesGrid"></div>
+        </section>
+
+        <!-- 3. Self-Published Carousel -->
+        <section class="content-section container" id="self-published">
+          <div class="section-header">
+            <h2 class="section-title">Self-Published</h2>
+            <div class="carousel-nav-btns">
+              <button class="section-arrow-btn" data-carousel-prev="selfPublishedTrack" aria-label="Scroll Self-Published left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button class="section-arrow-btn" data-carousel-next="selfPublishedTrack" aria-label="Scroll Self-Published right">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="cover-carousel" id="selfPublishedTrack"></div>
+        </section>
+
+        <!-- 4. Seasonal Carousel -->
+        <section class="content-section container" id="seasonal">
+          <div class="section-header">
+            <h2 class="section-title">Seasonal: Winter 2026</h2>
+            <div class="carousel-nav-btns">
+              <button class="section-arrow-btn" data-carousel-prev="seasonalTrack" aria-label="Scroll Seasonal left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button class="section-arrow-btn" data-carousel-next="seasonalTrack" aria-label="Scroll Seasonal right">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="cover-carousel" id="seasonalTrack"></div>
+        </section>
+
+        <!-- 5. Recently Added Carousel -->
+        <section class="content-section container" id="recently-added">
+          <div class="section-header">
+            <h2 class="section-title">Recently Added</h2>
+            <div class="carousel-nav-btns">
+              <button class="section-arrow-btn" data-carousel-prev="recentlyAddedTrack" aria-label="Scroll Recently Added left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button class="section-arrow-btn" data-carousel-next="recentlyAddedTrack" aria-label="Scroll Recently Added right">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="cover-carousel" id="recentlyAddedTrack"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Quick Manga Preview Modal (stays on homepage) -->
+  <div class="modal-overlay" id="mangaModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="icon-btn modal-close-btn" id="modalCloseBtn" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
