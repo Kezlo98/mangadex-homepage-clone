@@ -224,17 +224,21 @@ body {
 .twin-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 7px 16px;
+  gap: 10px;
+  padding: 5px 16px 5px 6px;
   border-radius: 999px;
   border: none;
   background: transparent;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(255, 255, 255, 0.86);
   font-family: inherit;
-  font-size: 0.85rem;
+  font-size: 0.86rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background 180ms ease, color 180ms ease;
+  transition: background 180ms ease, color 180ms ease, transform 160ms ease;
+}
+
+.twin-btn:hover {
+  transform: translateY(-1px);
 }
 
 .twin-btn.active {
@@ -242,20 +246,13 @@ body {
   color: #1c1917;
 }
 
-.twin-dot {
-  width: 10px;
-  height: 10px;
+.twin-avatar {
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-}
-
-.aether-dot {
-  background: #f59e0b;
-  box-shadow: 0 0 8px #fbbf24;
-}
-
-.lumine-dot {
-  background: #93c5fd;
-  box-shadow: 0 0 8px #bfdbfe;
+  object-fit: cover;
+  border: 2px solid rgba(255, 241, 194, 0.75);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
 .start-gate-btn {
@@ -562,9 +559,18 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.84rem;
+  font-size: 0.86rem;
   font-weight: 700;
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.hud-char-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gi-gold);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
 }
 
 .char-element {
@@ -700,19 +706,48 @@ body {
   bottom: 76px;
   left: 50%;
   transform: translateX(-50%);
-  width: min(720px, calc(100vw - 32px));
-  padding: 18px 24px 16px;
-  border-radius: 14px;
-  background: linear-gradient(180deg, rgba(18, 24, 40, 0.86), rgba(12, 16, 28, 0.94));
+  width: min(740px, calc(100vw - 32px));
+  padding: 16px 22px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(18, 24, 40, 0.88), rgba(12, 16, 28, 0.95));
   border: 1.5px solid var(--gi-border);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.58);
   pointer-events: auto;
   z-index: 50;
 }
 
 .dialogue-box[hidden] {
   display: none;
+}
+
+.dialogue-inner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.dialogue-portrait-wrap {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, #fff1c2, #d4a343);
+  box-shadow: 0 0 20px rgba(244, 214, 140, 0.45);
+  flex-shrink: 0;
+}
+
+.dialogue-portrait {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.dialogue-content {
+  flex: 1;
+  min-width: 0;
 }
 
 .dialogue-speaker-row {
