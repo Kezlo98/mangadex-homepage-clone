@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Genshin Impact — Opening 3D (Three.js)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="genshin.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- 3D Viewport Canvas -->
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- White Flash Transition (Celestia Doors → Starfell Beach) -->
+  <div class="flash-overlay" id="flashOverlay"></div>
+
+  <!-- Floating Damage / Floating Text Layer -->
+  <div class="damage-layer" id="damageLayer"></div>
+
+  <!-- ======================================================================
+       PHASE 1: CELESTIA OPENING TITLE SCREEN
+       ====================================================================== -->
+  <div class="title-screen" id="titleScreen">
+    <div class="title-topbar">
+      <a href="index.html" class="back-home-pill" title="Quay lại MangaDex">
+        ← MangaDex Home
+      </a>
+      <button class="sound-pill" id="titleSoundBtn" title="Bật/Tắt âm thanh">
+        🔊 Âm thanh: Bật
+      </button>
+    </div>
+
+    <div class="title-center">
+      <div class="title-eyebrow">THREE.JS PLAYABLE PROLOGUE</div>
+      <h1 class="genshin-logo">
+        GENSHIN
+        <span class="genshin-logo-sub">IMPACT</span>
+      </h1>
+      <p class="title-subtitle">Chương Mở Đầu · Bãi Biển Starfell &amp; Thất Thiên Thần Tượng</p>
+
+      <div class="traveler-picker" id="travelerPicker">
+        <button class="twin-btn active" data-twin="aether">
+          <span class="twin-dot aether-dot"></span>
+          Aether (Anh)
+        </button>
+        <button class="twin-btn" data-twin="lumine">
+          <span class="twin-dot lumine-dot"></span>
+          Lumine (Em)
+        </button>
+      </div>
+
+      <button class="start-gate-btn" id="startGameBtn">
+        <span class="start-diamond">✦</span>
+        <span>Nhấn Để Mở Cổng &amp; Bắt Đầu</span>
+        <span class="start-diamond">✦</span>
+      </button>
+      <p class="title-hint">Di chuyển: WASD · Xoay camera: Kéo chuột · Đánh: Click / J · Kỹ năng Phong: E · Nhảy/Lượn: Space</p>
+    </div>
+
+    <div class="title-footer">
+      <span>Server: Mondstadt · Starfell Valley</span>
+      <span>Built with Three.js (WebGL)</span>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       PHASE 2: IN-GAME HUD (STARFELL BEACH PLAYABLE PROLOGUE)
+       ====================================================================== -->
+  <div class="game-hud" id="gameHud" hidden>
+    <!-- Top Left: Minimap + Quest Tracker -->
+    <div class="hud-top-left">
+      <div class="minimap-wrap">
+        <canvas id="minimapCanvas" width="136" height="136"></canvas>
+        <div class="minimap-ring"></div>
+        <span class="minimap-compass">N</span>
+      </div>
+
+      <div class="quest-tracker" id="questTracker">
+        <div class="quest-tag">✦ NHIỆM VỤ MA THẦN · MỞ ĐẦU</div>
+        <div class="quest-title" id="questTitle">Người Bạn Đồng Hành Bất Ngờ</div>
+        <div class="quest-objective" id="questObjective">Nói chuyện với Paimon trên bãi biển</div>
+        <div class="quest-distance" id="questDistance"></div>
+      </div>
+    </div>
+
+    <!-- Top Right: Controls / Back / Sound / Help -->
+    <div class="hud-top-right">
+      <div class="stat-pill" id="anemoculusCounter" title="Phong Thần Đồng đã thu thập">
+        <span class="anemo-glyph">❖</span>
+        <span id="anemoCountText">0 / 3</span>
+      </div>
+      <button class="hud-icon-btn" id="hudSoundBtn" title="Bật/Tắt âm thanh">🔊</button>
+      <button class="hud-icon-btn" id="hudHelpBtn" title="Hướng dẫn điều khiển">?</button>
+      <a href="index.html" class="hud-back-btn" title="Quay lại MangaDex">Trang chủ</a>
+    </div>
+
+    <!-- Center Crosshair & Interact Prompt -->
+    <div class="interact-prompt" id="interactPrompt" hidden>
+      <span class="key-cap">F</span>
+      <span id="interactLabel">Tương tác</span>
+    </div>
+
+    <!-- Stamina Bar (shows while sprinting / gliding) -->
+    <div class="stamina-wrap" id="staminaWrap" hidden>
+      <div class="stamina-bar-bg">
+        <div class="stamina-bar-fill" id="staminaFill"></div>
+      </div>
+      <span class="stamina-label" id="staminaLabel">STAMINA</span>
+    </div>
+
+    <!-- Bottom Center: Traveler HP & Status -->
+    <div class="hud-bottom-center">
+      <div class="character-plate">
+        <span class="char-element">✦</span>
+        <span class="char-name" id="hudCharName">Aether</span>
+        <span class="char-level">Lv. 1</span>
+      </div>
+      <div class="hp-bar-track">
+        <div class="hp-bar-fill" id="hpBarFill" style="width: 100%"></div>
+        <span class="hp-text" id="hpText">1000 / 1000</span>
+      </div>
+    </div>
+
+    <!-- Bottom Right: Combat Skills & Controls -->
+    <div class="hud-bottom-right">
+      <button class="skill-btn" id="btnGlide" title="Nhảy / Lượn (Space)">
+        <span class="skill-icon">🪽</span>
+        <span class="skill-key">Space</span>
+      </button>
+      <button class="skill-btn" id="btnDash" title="Lướt nhanh (Shift)">
+        <span class="skill-icon">💨</span>
+        <span class="skill-key">Shift</span>
+      </button>
+      <button class="skill-btn skill-anemo" id="btnSkillE" title="Phong Ba Kiếm (E)">
+        <span class="skill-icon">🌀</span>
+        <span class="skill-key">E</span>
+        <span class="skill-cd" id="skillECd" hidden>0</span>
+      </button>
+      <button class="skill-btn skill-attack" id="btnAttack" title="Tấn công thường (Click / J)">
+        <span class="skill-icon">⚔️</span>
+        <span class="skill-key">J / LMB</span>
+      </button>
+    </div>
+
+    <!-- Mobile / On-screen Directional Pad (visible on touch/small screens) -->
+    <div class="mobile-dpad" id="mobileDpad">
+      <button class="dpad-btn" data-dir="up">▲</button>
+      <div class="dpad-mid">
+        <button class="dpad-btn" data-dir="left">◀</button>
+        <button class="dpad-btn" data-dir="down">▼</button>
+        <button class="dpad-btn" data-dir="right">▶</button>
+      </div>
+    </div>
+
+    <!-- Story Dialogue Overlay (Paimon & Opening Narration) -->
+    <div class="dialogue-box" id="dialogueBox" hidden>
+      <div class="dialogue-speaker-row">
+        <span class="dialogue-speaker" id="dialogueSpeaker">Paimon</span>
+        <span class="dialogue-role" id="dialogueRole">Bạn đồng hành khẩn cấp</span>
+      </div>
+      <p class="dialogue-text" id="dialogueText"></p>
+      <div class="dialogue-actions">
+        <button class="dialogue-skip-btn" id="dialogueSkipBtn">Bỏ qua</button>
+        <button class="dialogue-next-btn" id="dialogueNextBtn">Tiếp tục ▸</button>
+      </div>
+    </div>
+
+    <!-- Area Discovery / Quest Complete Banner -->
+    <div class="region-banner" id="regionBanner" hidden>
+      <div class="region-line"></div>
+      <div class="region-title" id="regionBannerTitle">Bãi Biển Starfell</div>
+      <div class="region-sub" id="regionBannerSub">Mondstadt · Thành Phố Của Tự Do</div>
+      <div class="region-line"></div>
+    </div>
+
+    <!-- Controls Help Modal -->
+    <div class="help-modal" id="helpModal" hidden>
+      <div class="help-card">
+        <h3>Điều Khiển Genshin 3D</h3>
+        <ul>
+          <li><strong>W A S D / Mũi tên</strong>: Di chuyển nhân vật</li>
+          <li><strong>Kéo chuột trái / phải</strong>: Xoay camera 360° (lăn chuột để zoom)</li>
+          <li><strong>Space</strong>: Nhảy — bấm <strong>Space lần nữa trên không</strong> để mở cánh lượn!</li>
+          <li><strong>Shift</strong>: Chạy nhanh / Lướt né</li>
+          <li><strong>Click chuột / Phím J</strong>: Chém kiếm liên hoàn đánh Slime</li>
+          <li><strong>Phím E</strong>: Kỹ năng nguyên tố Phong — <em>Kiếm Gió Lốc (Palm Vortex)</em></li>
+          <li><strong>Phím F</strong>: Tương tác (mở rương, nhặt Phong Thần Đồng, cộng hưởng Thần Tượng)</li>
+        </ul>
+        <button class="dialogue-next-btn" id="closeHelpBtn">Đã hiểu</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="genshin.js"></script>
+</body>
+</html>

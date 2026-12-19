@@ -296,6 +296,7 @@ const ALL_MANGA = [
 const I18N = {
   en: {
     navHome: 'Home',
+    navGenshin: 'Genshin 3D',
     navFollows: 'Follows',
     navUpdates: 'Updates',
     navLibrary: 'Library',
@@ -341,6 +342,7 @@ const I18N = {
   },
   vi: {
     navHome: 'Trang chủ',
+    navGenshin: 'Chơi Genshin 3D',
     navFollows: 'Theo dõi',
     navUpdates: 'Mới cập nhật',
     navLibrary: 'Thư viện',
@@ -386,6 +388,7 @@ const I18N = {
   },
   ja: {
     navHome: 'ホーム',
+    navGenshin: '原神 3D 体験',
     navFollows: 'フォロー',
     navUpdates: '更新一覧',
     navLibrary: 'ライブラリ',

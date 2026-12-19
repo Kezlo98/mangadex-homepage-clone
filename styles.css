@@ -237,6 +237,23 @@ img {
   color: #ffffff;
 }
 
+.nav-item-genshin {
+  background: linear-gradient(135deg, rgba(75, 225, 195, 0.16), rgba(244, 214, 140, 0.18));
+  border: 1px solid rgba(244, 214, 140, 0.35);
+  color: var(--text-primary);
+}
+
+.nav-item-genshin:hover {
+  background: linear-gradient(135deg, rgba(75, 225, 195, 0.28), rgba(244, 214, 140, 0.3));
+}
+
+.genshin-spark {
+  color: #f4d68c;
+  font-size: 1rem;
+  width: 19px;
+  text-align: center;
+}
+
 .nav-icon {
   width: 19px;
   height: 19px;
@@ -401,6 +418,28 @@ img {
   align-items: center;
   gap: 12px;
   margin-left: auto;
+}
+
+.topbar-genshin-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 13px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  border: 1px solid rgba(244, 214, 140, 0.55);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 2px 12px rgba(14, 165, 233, 0.35);
+  transition: transform var(--transition-fast), filter var(--transition-fast);
+}
+
+.topbar-genshin-btn:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
 }
 
 /* Search Box */
@@ -1411,6 +1450,11 @@ img {
 
   .ui-lang-switch {
     display: none;
+  }
+
+  .topbar-genshin-btn {
+    padding: 0 9px;
+    font-size: 0.74rem;
   }
 
   .hero-slide {
