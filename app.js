@@ -291,6 +291,223 @@ const ALL_MANGA = [
 ].filter((item, index, arr) => arr.findIndex((x) => x.title === item.title) === index);
 
 /* ==========================================================================
+   Multi-Language UI Dictionary (EN / VI / JA)
+   ========================================================================== */
+const I18N = {
+  en: {
+    navHome: 'Home',
+    navFollows: 'Follows',
+    navUpdates: 'Updates',
+    navLibrary: 'Library',
+    navMdLists: 'MDLists',
+    navMyGroups: 'My Groups',
+    navHistory: 'Reading History',
+    navTitles: 'Titles',
+    navAdvSearch: 'Advanced Search',
+    navRecentlyAdded: 'Recently Added',
+    navLatestUpdates: 'Latest Updates',
+    navRandom: 'Random',
+    navCommunity: 'Community',
+    navForums: 'Forums',
+    navGroups: 'Groups',
+    navUsers: 'Users',
+    navRules: 'Site Rules',
+    navAnnouncements: 'Announcements',
+    navAbout: 'About Us',
+    searchPlaceholder: 'Search',
+    guestReader: 'Guest Reader',
+    localSession: 'Local Session',
+    themeLabel: 'Theme',
+    themeDark: 'Dark',
+    themeLight: 'Light',
+    themeSlate: 'Slate',
+    languageLabel: 'Language',
+    myLibrary: 'My Library',
+    popularNewTitles: 'Popular New Titles',
+    latestUpdates: 'Latest Updates',
+    filterAll: 'All',
+    selfPublished: 'Self-Published',
+    seasonalTitle: 'Seasonal: Winter 2026',
+    recentlyAdded: 'Recently Added',
+    followsWord: 'Follows',
+    statusOngoing: 'Ongoing',
+    addToLibrary: '+ Add to Library',
+    inLibrary: '✓ In Library',
+    closeBtn: 'Close',
+    removeBtn: 'Remove',
+    emptyLibrary: 'Your library is empty. Click any title on the homepage to add it here.',
+    noSearchMatches: (q) => `No titles matching "${q}"`,
+    noSynopsis: 'No synopsis available.',
+  },
+  vi: {
+    navHome: 'Trang chủ',
+    navFollows: 'Theo dõi',
+    navUpdates: 'Mới cập nhật',
+    navLibrary: 'Thư viện',
+    navMdLists: 'Danh sách MD',
+    navMyGroups: 'Nhóm của tôi',
+    navHistory: 'Lịch sử đọc',
+    navTitles: 'Truyện',
+    navAdvSearch: 'Tìm kiếm nâng cao',
+    navRecentlyAdded: 'Mới thêm gần đây',
+    navLatestUpdates: 'Chương mới nhất',
+    navRandom: 'Ngẫu nhiên',
+    navCommunity: 'Cộng đồng',
+    navForums: 'Diễn đàn',
+    navGroups: 'Nhóm dịch',
+    navUsers: 'Thành viên',
+    navRules: 'Nội quy',
+    navAnnouncements: 'Thông báo',
+    navAbout: 'Giới thiệu',
+    searchPlaceholder: 'Tìm kiếm truyện...',
+    guestReader: 'Khách đọc truyện',
+    localSession: 'Phiên cục bộ',
+    themeLabel: 'Giao diện',
+    themeDark: 'Tối',
+    themeLight: 'Sáng',
+    themeSlate: 'Xám xanh',
+    languageLabel: 'Ngôn ngữ',
+    myLibrary: 'Thư viện của tôi',
+    popularNewTitles: 'Truyện Mới Nổi Bật',
+    latestUpdates: 'Mới Cập Nhật',
+    filterAll: 'Tất cả',
+    selfPublished: 'Tự Xuất Bản',
+    seasonalTitle: 'Theo Mùa: Đông 2026',
+    recentlyAdded: 'Mới Thêm Gần Đây',
+    followsWord: 'Theo dõi',
+    statusOngoing: 'Đang tiến hành',
+    addToLibrary: '+ Thêm vào thư viện',
+    inLibrary: '✓ Đã lưu thư viện',
+    closeBtn: 'Đóng',
+    removeBtn: 'Xóa',
+    emptyLibrary: 'Thư viện của bạn đang trống. Hãy bấm vào bất kỳ truyện nào trên trang chủ để lưu lại.',
+    noSearchMatches: (q) => `Không tìm thấy truyện khớp với "${q}"`,
+    noSynopsis: 'Chưa có mô tả.',
+  },
+  ja: {
+    navHome: 'ホーム',
+    navFollows: 'フォロー',
+    navUpdates: '更新一覧',
+    navLibrary: 'ライブラリ',
+    navMdLists: 'MDリスト',
+    navMyGroups: 'マイグループ',
+    navHistory: '閲覧履歴',
+    navTitles: '作品一覧',
+    navAdvSearch: '詳細検索',
+    navRecentlyAdded: '最近追加された作品',
+    navLatestUpdates: '最新の更新',
+    navRandom: 'ランダム',
+    navCommunity: 'コミュニティ',
+    navForums: 'フォーラム',
+    navGroups: '翻訳グループ',
+    navUsers: 'ユーザー',
+    navRules: '利用規約',
+    navAnnouncements: 'お知らせ',
+    navAbout: 'MangaDexについて',
+    searchPlaceholder: '作品を検索...',
+    guestReader: 'ゲスト読者',
+    localSession: 'ローカルセッション',
+    themeLabel: 'テーマ',
+    themeDark: 'ダーク',
+    themeLight: 'ライト',
+    themeSlate: 'スレート',
+    languageLabel: '表示言語',
+    myLibrary: 'マイライブラリ',
+    popularNewTitles: '人気の新着作品',
+    latestUpdates: '最新の更新',
+    filterAll: 'すべて',
+    selfPublished: 'インディーズ作品',
+    seasonalTitle: '季節のおすすめ：2026年冬',
+    recentlyAdded: '最近追加された作品',
+    followsWord: 'フォロー',
+    statusOngoing: '連載中',
+    addToLibrary: '+ ライブラリに追加',
+    inLibrary: '✓ ライブラリ登録済み',
+    closeBtn: '閉じる',
+    removeBtn: '削除',
+    emptyLibrary: 'ライブラリは空です。ホームページの作品をクリックして追加してください。',
+    noSearchMatches: (q) => `「${q}」に一致する作品はありません`,
+    noSynopsis: 'あらすじはありません。',
+  },
+};
+
+const HERO_LOCALIZED = {
+  'kagurabachi-chronicles': {
+    vi: {
+      title: 'Hồng Nhận Của Bình Minh Thứ Bảy',
+      synopsis: 'Thợ rèn trẻ Ren thừa kế sáu thanh katana bị nguyền rủa từ cuộc chiến Nhật Thực. Khi băng nhóm bóng tối đánh cắp chúng, cậu mang theo thanh kiếm thứ bảy bước vào đô thị Edo rực ánh đèn neon để đòi lại di sản gia đình.',
+    },
+    ja: {
+      title: '第七の夜明けの紅の刃',
+      synopsis: '若き刀匠レンは、日食戦争で鍛えられた六振りの呪われた刀を受け継ぐ。闇の組織に刀を奪われた彼は、未完の七本目の刀を手にネオン輝く江戸メトロポリスへ旅立つ。',
+    },
+  },
+  'atelier-starlight': {
+    vi: {
+      title: 'Xưởng Phép Ánh Sao & Đồng Hồ Cơ',
+      synopsis: 'Tại quần đảo trên mây nơi phép thuật được vẽ bằng ánh sao lỏng, cô thợ đồng hồ tập sự vô tình kích hoạt ấn ký thiên thể cấm — biến xưởng của sư phụ thành la bàn trôi dạt bị Đại Thiên Văn Đài truy lùng.',
+    },
+    ja: {
+      title: '星明りと時計仕掛けのアトリエ',
+      synopsis: '液体の星明りで魔法を描く空の群島。見習い時計職人の少女が禁じられた星辰の紋様を起動したことで、師匠の工房は大天文台に追われる漂流羅針盤となってしまう。',
+    },
+  },
+  'subzero-courier': {
+    vi: {
+      title: 'Tốc Hành Âm Độ: Bưu Chính Địa Cực',
+      synopsis: 'Nhiều thập kỷ sau Đại Băng Hà, nhân loại sống trong các thành phố mái vòm nối với nhau bằng tàu bọc thép. Người đưa thư tân binh Haru vận chuyển thư tay — và những bí mật chết người — xuyên qua vùng băng tuyết.',
+    },
+    ja: {
+      title: '氷点下特急：極地郵便サービス',
+      synopsis: '大氷河期から数十年、人類は装甲雪上列車のみで結ばれたドーム都市で生き延びていた。新人配達員ハルは手紙と危険な秘密を運び、白銀の荒野を駆け抜ける。',
+    },
+  },
+  'midnight-ramen-alley': {
+    vi: {
+      title: 'Quán Ramen Nửa Đêm Ở Sân Ga Số 9',
+      synopsis: 'Mỗi đêm sau chuyến tàu cuối, một quầy ramen nhỏ mở cửa trên sân ga Tokyo bỏ hoang. Nhân viên văn phòng, họa sĩ mất ngủ và những linh hồn lang thang tìm đến bát shoyu nóng hổi để bắt đầu lại.',
+    },
+    ja: {
+      title: '9番ホームの真夜中ラーメン',
+      synopsis: '終電が去った毎晩、東京の廃ホームに小さなラーメン屋台が開く。残業帰りの会社員や不眠の芸術家、迷える魂たちが温かい醤油ラーメンを囲み、静かな再出発を見つける。',
+    },
+  },
+  'iron-valkyrie-protocol': {
+    vi: {
+      title: 'Nữ Chiến Thần Thép: Giao Thức Quỹ Đạo',
+      synopsis: 'Khi các thang máy quỹ đạo nổi loạn khóa chặt Trái Đất dưới lớp mảnh vỡ, một phi công thử nghiệm bị thất sủng cùng AI tự hành phải hạ cánh từ quỹ đạo thấp để phơi bày kẻ phá hoại hiệp ước hành tinh.',
+    },
+    ja: {
+      title: '鉄の戦乙女：軌道プロトコル',
+      synopsis: '暴走した軌道エレベーターが地球をデブリの壁で封鎖した時、失脚したテストパイロットと自律型フレームAIは低軌道から降下し、惑星条約破壊の黒幕を追う。',
+    },
+  },
+  'emerald-apotheca': {
+    vi: {
+      title: 'Sổ Tay Dược Sư Ngọc Lục Bảo',
+      synopsis: 'Một cô dược sư sắc sảo mê mẩn các loại độc dược hiếm bị triệu vào Hoàng cung. Giữa âm mưu triều chính và những căn bệnh kỳ lạ, cô lần lượt phá giải bí ẩn qua từng lọ thuốc.',
+    },
+    ja: {
+      title: '翡翠の薬屋の事件簿',
+      synopsis: '珍しい毒に目がない毒舌の薬師が皇宮へ召し抱えられる。宮廷の陰謀と奇妙な病の渦巻く中、彼女は一滴の薬から次々と謎を解き明かしていく。',
+    },
+  },
+};
+
+function formatRelativeTime(enTime) {
+  if (state.uiLang === 'en') return enTime;
+  const minMatch = enTime.match(/^(\d+)\s+minutes?\s+ago$/);
+  if (minMatch) {
+    return state.uiLang === 'ja' ? `${minMatch[1]}分前` : `${minMatch[1]} phút trước`;
+  }
+  const hrMatch = enTime.match(/^(\d+)\s+hours?\s+ago$/);
+  if (hrMatch) {
+    return state.uiLang === 'ja' ? `${hrMatch[1]}時間前` : `${hrMatch[1]} giờ trước`;
+  }
+  return enTime;
+}
+
+/* ==========================================================================
    State & Persistence
    ========================================================================== */
 const state = {
@@ -298,8 +515,36 @@ const state = {
   heroTimer: null,
   langFilter: 'all',
   theme: localStorage.getItem('md_theme') || 'dark',
+  uiLang: localStorage.getItem('md_ui_lang') || 'en',
   library: JSON.parse(localStorage.getItem('md_library') || '[]'),
 };
+
+function t(key) {
+  const dict = I18N[state.uiLang] || I18N.en;
+  return dict[key] !== undefined ? dict[key] : I18N.en[key];
+}
+
+function applyUiLanguage(lang) {
+  if (!I18N[lang]) lang = 'en';
+  state.uiLang = lang;
+  document.documentElement.setAttribute('lang', lang);
+  localStorage.setItem('md_ui_lang', lang);
+
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const val = t(el.dataset.i18n);
+    if (typeof val === 'string') el.textContent = val;
+  });
+
+  const searchInput = document.getElementById('searchInput');
+  if (searchInput) searchInput.placeholder = t('searchPlaceholder');
+
+  document.querySelectorAll('[data-ui-lang]').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.uiLang === lang);
+  });
+
+  renderHeroSlide();
+  renderLatestUpdates();
+}
 
 function saveLibrary() {
   localStorage.setItem('md_library', JSON.stringify(state.library));
@@ -344,6 +589,9 @@ function renderHeroDots() {
 
 function renderHeroSlide() {
   const item = POPULAR_TITLES[state.heroIndex];
+  const loc = (HERO_LOCALIZED[item.id] && HERO_LOCALIZED[item.id][state.uiLang]) || null;
+  const displayTitle = loc ? loc.title : item.title;
+  const displaySynopsis = loc ? loc.synopsis : item.synopsis;
   const slideEl = document.getElementById('heroSlide');
   const backdropEl = document.getElementById('heroBackdrop');
 
@@ -352,10 +600,10 @@ function renderHeroSlide() {
     backdropEl.style.backgroundImage = `url("${item.cover}")`;
     const coverImg = document.getElementById('heroCover');
     coverImg.src = item.cover;
-    coverImg.alt = item.title;
+    coverImg.alt = displayTitle;
 
-    document.getElementById('heroTitle').textContent = item.title;
-    document.getElementById('heroSynopsis').textContent = item.synopsis;
+    document.getElementById('heroTitle').textContent = displayTitle;
+    document.getElementById('heroSynopsis').textContent = displaySynopsis;
     document.getElementById('heroAuthor').textContent = item.author;
     document.getElementById('heroCounter').textContent = `NO. ${state.heroIndex + 1}`;
 
@@ -429,7 +677,7 @@ function renderLatestUpdates() {
                   </svg>
                   <span>${escapeXml(item.group)}</span>
                 </span>
-                <span class="update-time">${item.time}</span>
+                <span class="update-time">${formatRelativeTime(item.time)}</span>
               </div>
             </div>
           </article>
@@ -491,28 +739,31 @@ const modalBody = document.getElementById('modalBody');
 
 function openMangaModal(manga) {
   const isSaved = state.library.includes(manga.title);
+  const loc = (HERO_LOCALIZED[manga.id] && HERO_LOCALIZED[manga.id][state.uiLang]) || null;
+  const displayTitle = loc ? loc.title : manga.title;
+  const displaySynopsis = loc ? loc.synopsis : manga.synopsis || t('noSynopsis');
   const tagsHtml = (manga.tags || ['MANGA'])
-    .map((t) => `<span class="tag-pill">${escapeXml(t)}</span>`)
+    .map((tTag) => `<span class="tag-pill">${escapeXml(tTag)}</span>`)
     .join('');
 
   modalBody.innerHTML = `
     <div class="modal-grid">
-      <img class="modal-cover" src="${manga.cover}" alt="${escapeXml(manga.title)}" />
+      <img class="modal-cover" src="${manga.cover}" alt="${escapeXml(displayTitle)}" />
       <div>
-        <h2 class="modal-title" id="modalTitle">${escapeXml(manga.title)}</h2>
+        <h2 class="modal-title" id="modalTitle">${escapeXml(displayTitle)}</h2>
         <div class="modal-author">${escapeXml(manga.author || 'Unknown Author')}</div>
         <div class="modal-stats">
           <span class="modal-stat-accent">★ ${manga.rating || '8.80'}</span>
-          <span>⚑ ${manga.follows || '24.5K'} Follows</span>
-          <span>● ${manga.status || 'Ongoing'}</span>
+          <span>⚑ ${manga.follows || '24.5K'} ${t('followsWord')}</span>
+          <span>● ${t('statusOngoing')}</span>
         </div>
         <div class="hero-tags">${tagsHtml}</div>
-        <p class="modal-synopsis">${escapeXml(manga.synopsis || 'No synopsis available.')}</p>
+        <p class="modal-synopsis">${escapeXml(displaySynopsis)}</p>
         <div class="modal-actions">
           <button class="btn-primary" id="modalLibraryBtn">
-            ${isSaved ? '✓ In Library' : '+ Add to Library'}
+            ${isSaved ? t('inLibrary') : t('addToLibrary')}
           </button>
-          <button class="btn-secondary" id="modalDismissBtn">Close</button>
+          <button class="btn-secondary" id="modalDismissBtn">${t('closeBtn')}</button>
         </div>
       </div>
     </div>
@@ -540,10 +791,10 @@ function openLibraryModal() {
     .filter(Boolean);
 
   modalBody.innerHTML = `
-    <h2 class="modal-title" id="modalTitle">My Library (${savedItems.length})</h2>
+    <h2 class="modal-title" id="modalTitle">${t('myLibrary')} (${savedItems.length})</h2>
     ${
       savedItems.length === 0
-        ? `<p class="modal-synopsis">Your library is empty. Click any title on the homepage to add it here.</p>`
+        ? `<p class="modal-synopsis">${t('emptyLibrary')}</p>`
         : `<div class="library-list">
             ${savedItems
               .map(
@@ -554,7 +805,7 @@ function openLibraryModal() {
                   <div class="update-manga-title">${escapeXml(m.title)}</div>
                   <div class="search-result-meta">${escapeXml(m.author || '')} · ★ ${m.rating}</div>
                 </div>
-                <button class="btn-secondary" data-remove-title="${escapeXml(m.title)}">Remove</button>
+                <button class="btn-secondary" data-remove-title="${escapeXml(m.title)}">${t('removeBtn')}</button>
               </div>
             `
               )
@@ -600,7 +851,7 @@ function setupSearch() {
     ).slice(0, 6);
 
     if (!matches.length) {
-      dropdown.innerHTML = `<div class="search-empty">No titles matching "${escapeXml(query)}"</div>`;
+      dropdown.innerHTML = `<div class="search-empty">${escapeXml(t('noSearchMatches')(query))}</div>`;
     } else {
       dropdown.innerHTML = matches
         .map(
@@ -761,6 +1012,10 @@ function setupInteractions() {
     btn.addEventListener('click', () => applyTheme(btn.dataset.themeChoice));
   });
 
+  document.querySelectorAll('[data-ui-lang]').forEach((btn) => {
+    btn.addEventListener('click', () => applyUiLanguage(btn.dataset.uiLang));
+  });
+
   // Library & Random links
   document.getElementById('openLibraryModalBtn').addEventListener('click', () => {
     profileDropdown.hidden = true;
@@ -800,9 +1055,8 @@ document.addEventListener('DOMContentLoaded', () => {
   applyTheme(state.theme);
   updateLibraryBadges();
   renderHeroDots();
-  renderHeroSlide();
+  applyUiLanguage(state.uiLang);
   resetHeroAutoplay();
-  renderLatestUpdates();
   renderCoverCarousel('selfPublishedTrack', SELF_PUBLISHED);
   renderCoverCarousel('seasonalTrack', SEASONAL_TITLES);
   renderCoverCarousel('recentlyAddedTrack', RECENTLY_ADDED);

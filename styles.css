@@ -523,6 +523,55 @@ img {
   color: var(--text-muted);
 }
 
+/* UI Language Switcher */
+.ui-lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  backdrop-filter: blur(6px);
+}
+
+.ui-lang-btn {
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.ui-lang-btn:hover {
+  color: var(--text-primary);
+}
+
+.ui-lang-btn.active {
+  background-color: var(--md-primary);
+  color: #ffffff;
+}
+
+.lang-pill {
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 600;
+  background-color: var(--bg-accent);
+  color: var(--text-secondary);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.lang-pill:hover {
+  color: var(--text-primary);
+}
+
+.lang-pill.active {
+  background-color: var(--md-primary);
+  color: #ffffff;
+}
+
 /* Profile & Theme Dropdown */
 .profile-menu-wrap {
   position: relative;
@@ -1357,6 +1406,10 @@ img {
   }
 
   .search-kbd {
+    display: none;
+  }
+
+  .ui-lang-switch {
     display: none;
   }
 
