@@ -431,8 +431,41 @@ const I18N = {
   },
 };
 
-const HERO_LOCALIZED = {
-  'kagurabachi-chronicles': {
+const TAG_I18N = {
+  ACTION: { vi: 'HÀNH ĐỘNG', ja: 'アクション' },
+  FANTASY: { vi: 'GIẢ TƯỞNG', ja: 'ファンタジー' },
+  SUPERNATURAL: { vi: 'SIÊU NHIÊN', ja: '超常現象' },
+  SHONEN: { vi: 'SHONEN', ja: '少年' },
+  SWORDPLAY: { vi: 'KIẾM THUẬT', ja: '剣戟' },
+  ADVENTURE: { vi: 'PHIÊU LƯU', ja: '冒険' },
+  MAGIC: { vi: 'PHÉP THUẬT', ja: '魔法' },
+  'SLICE OF LIFE': { vi: 'ĐỜI THƯỜNG', ja: '日常' },
+  'AWARD WINNING': { vi: 'ĐOẠT GIẢI', ja: '受賞作' },
+  'SCI-FI': { vi: 'KHOA HỌC VIỄN TƯỞNG', ja: 'SF' },
+  DRAMA: { vi: 'CHÍNH KỊCH', ja: 'ドラマ' },
+  SURVIVAL: { vi: 'SINH TỒN', ja: 'サバイバル' },
+  SEINEN: { vi: 'SEINEN', ja: '青年' },
+  MYSTERY: { vi: 'TRINH THÁM', ja: 'ミステリー' },
+  COOKING: { vi: 'ẨM THỰC', ja: '料理' },
+  COMEDY: { vi: 'HÀI HƯỚC', ja: 'コメディ' },
+  ROMANCE: { vi: 'LÃNG MẠN', ja: '恋愛' },
+  MECHA: { vi: 'NGƯỜI MÁY', ja: 'メカ' },
+  MILITARY: { vi: 'QUÂN SỰ', ja: 'ミリタリー' },
+  SUGGESTIVE: { vi: 'NHẠY CẢM', ja: '微エロ' },
+  HISTORICAL: { vi: 'LỊCH SỬ', ja: '歴史' },
+  ISEKAI: { vi: 'DỊ GIỚI', ja: '異世界' },
+  MUSIC: { vi: 'ÂM NHẠC', ja: '音楽' },
+  CYBERPUNK: { vi: 'CYBERPUNK', ja: 'サイバーパンク' },
+  HORROR: { vi: 'KINH DỊ', ja: 'ホラー' },
+  'SCHOOL LIFE': { vi: 'HỌC ĐƯỜNG', ja: '学園' },
+  SPORTS: { vi: 'THỂ THAO', ja: 'スポーツ' },
+  'WEB COMIC': { vi: 'WEB COMIC', ja: 'Webコミック' },
+  PHILOSOPHICAL: { vi: 'TRIẾT LÝ', ja: '哲学' },
+  MANGA: { vi: 'MANGA', ja: 'マンガ' },
+};
+
+const MANGA_LOCALIZED = {
+  'Crimson Blade of the Seventh Dawn': {
     vi: {
       title: 'Hồng Nhận Của Bình Minh Thứ Bảy',
       synopsis: 'Thợ rèn trẻ Ren thừa kế sáu thanh katana bị nguyền rủa từ cuộc chiến Nhật Thực. Khi băng nhóm bóng tối đánh cắp chúng, cậu mang theo thanh kiếm thứ bảy bước vào đô thị Edo rực ánh đèn neon để đòi lại di sản gia đình.',
@@ -442,7 +475,7 @@ const HERO_LOCALIZED = {
       synopsis: '若き刀匠レンは、日食戦争で鍛えられた六振りの呪われた刀を受け継ぐ。闇の組織に刀を奪われた彼は、未完の七本目の刀を手にネオン輝く江戸メトロポリスへ旅立つ。',
     },
   },
-  'atelier-starlight': {
+  'Atelier of Starlight & Clockwork': {
     vi: {
       title: 'Xưởng Phép Ánh Sao & Đồng Hồ Cơ',
       synopsis: 'Tại quần đảo trên mây nơi phép thuật được vẽ bằng ánh sao lỏng, cô thợ đồng hồ tập sự vô tình kích hoạt ấn ký thiên thể cấm — biến xưởng của sư phụ thành la bàn trôi dạt bị Đại Thiên Văn Đài truy lùng.',
@@ -452,7 +485,7 @@ const HERO_LOCALIZED = {
       synopsis: '液体の星明りで魔法を描く空の群島。見習い時計職人の少女が禁じられた星辰の紋様を起動したことで、師匠の工房は大天文台に追われる漂流羅針盤となってしまう。',
     },
   },
-  'subzero-courier': {
+  'Subzero Express: Polar Mail Service': {
     vi: {
       title: 'Tốc Hành Âm Độ: Bưu Chính Địa Cực',
       synopsis: 'Nhiều thập kỷ sau Đại Băng Hà, nhân loại sống trong các thành phố mái vòm nối với nhau bằng tàu bọc thép. Người đưa thư tân binh Haru vận chuyển thư tay — và những bí mật chết người — xuyên qua vùng băng tuyết.',
@@ -462,7 +495,7 @@ const HERO_LOCALIZED = {
       synopsis: '大氷河期から数十年、人類は装甲雪上列車のみで結ばれたドーム都市で生き延びていた。新人配達員ハルは手紙と危険な秘密を運び、白銀の荒野を駆け抜ける。',
     },
   },
-  'midnight-ramen-alley': {
+  'Midnight Ramen at Platform 9': {
     vi: {
       title: 'Quán Ramen Nửa Đêm Ở Sân Ga Số 9',
       synopsis: 'Mỗi đêm sau chuyến tàu cuối, một quầy ramen nhỏ mở cửa trên sân ga Tokyo bỏ hoang. Nhân viên văn phòng, họa sĩ mất ngủ và những linh hồn lang thang tìm đến bát shoyu nóng hổi để bắt đầu lại.',
@@ -472,7 +505,7 @@ const HERO_LOCALIZED = {
       synopsis: '終電が去った毎晩、東京の廃ホームに小さなラーメン屋台が開く。残業帰りの会社員や不眠の芸術家、迷える魂たちが温かい醤油ラーメンを囲み、静かな再出発を見つける。',
     },
   },
-  'iron-valkyrie-protocol': {
+  'Iron Valkyrie: Orbital Protocol': {
     vi: {
       title: 'Nữ Chiến Thần Thép: Giao Thức Quỹ Đạo',
       synopsis: 'Khi các thang máy quỹ đạo nổi loạn khóa chặt Trái Đất dưới lớp mảnh vỡ, một phi công thử nghiệm bị thất sủng cùng AI tự hành phải hạ cánh từ quỹ đạo thấp để phơi bày kẻ phá hoại hiệp ước hành tinh.',
@@ -482,7 +515,7 @@ const HERO_LOCALIZED = {
       synopsis: '暴走した軌道エレベーターが地球をデブリの壁で封鎖した時、失脚したテストパイロットと自律型フレームAIは低軌道から降下し、惑星条約破壊の黒幕を追う。',
     },
   },
-  'emerald-apotheca': {
+  'The Emerald Apothecary’s Ledger': {
     vi: {
       title: 'Sổ Tay Dược Sư Ngọc Lục Bảo',
       synopsis: 'Một cô dược sư sắc sảo mê mẩn các loại độc dược hiếm bị triệu vào Hoàng cung. Giữa âm mưu triều chính và những căn bệnh kỳ lạ, cô lần lượt phá giải bí ẩn qua từng lọ thuốc.',
@@ -492,7 +525,457 @@ const HERO_LOCALIZED = {
       synopsis: '珍しい毒に目がない毒舌の薬師が皇宮へ召し抱えられる。宮廷の陰謀と奇妙な病の渦巻く中、彼女は一滴の薬から次々と謎を解き明かしていく。',
     },
   },
+  'Dungeons & Espresso': {
+    vi: {
+      title: 'Hầm Ngục & Cà Phê Espresso',
+      synopsis: 'Một mạo hiểm giả quyết định mở quán cà phê đặc sản ngay trước cửa tầng 50 của hầm ngục.',
+    },
+    ja: {
+      title: 'ダンジョン＆エスプレッソ',
+      synopsis: '迷宮第50階層のすぐ外に本格スペシャルティコーヒー店を開いた冒険者の物語。',
+    },
+  },
+  'Glass Garden of Shibuya': {
+    vi: {
+      title: 'Khu Vườn Kính Ở Shibuya',
+      synopsis: 'Hai đối thủ bán hoa phát hiện ra họ cùng chăm sóc chung một khu vườn bí mật trên sân thượng.',
+    },
+    ja: {
+      title: '渋谷の硝子庭園',
+      synopsis: 'ライバル関係にある二人の花屋が、実は同じ屋上の秘密の庭園を世話し合っていたと知る。',
+    },
+  },
+  'Chronicles of the Wandering Golem': {
+    vi: {
+      title: 'Biên Niên Ký Người Đá Lang Thang',
+      synopsis: 'Một hộ vệ đất sét cổ đại tỉnh giấc hàng thế kỷ sau khi vương quốc của nó biến mất.',
+    },
+    ja: {
+      title: '放浪ゴーレム年代記',
+      synopsis: '仕えていた王国が滅びてから数百年後、古の粘土の守護者が静かに目を覚ます。',
+    },
+  },
+  'Overtime Hero in Another World': {
+    vi: {
+      title: 'Dũng Sĩ Tăng Ca Ở Dị Giới',
+      synopsis: 'Không thể đánh thành Ma Vương nếu phòng Nhân sự chưa duyệt đơn công tác.',
+    },
+    ja: {
+      title: '異世界残業勇者',
+      synopsis: '人事部の出張申請が通るまで、魔王城への突入は許可されない社畜勇者の奮闘記。',
+    },
+  },
+  'Paper Crane Detective Agency': {
+    vi: {
+      title: 'Văn Phòng Thám Tử Hạc Giấy',
+      synopsis: 'Một con hạc giấy để lại trên bàn thư viện dẫn đến vụ án bị lãng quên hàng thập kỷ.',
+    },
+    ja: {
+      title: '折鶴探偵事務所',
+      synopsis: '図書館の机に残された一羽の折り鶴が、数十年前の未解決事件へと繋がっていく。',
+    },
+  },
+  'Silent Strings of Autumn': {
+    vi: {
+      title: 'Dây Đàn Tĩnh Lặng Mùa Thu',
+      synopsis: 'Cựu thần đồng cello cầm lại cây vĩ cho buổi thi tuyển cuối cùng vào nhạc viện.',
+    },
+    ja: {
+      title: '秋の静かな弦',
+      synopsis: 'かつてのチェロの天才少女が、音楽院最後のオーディションに向けて再び弓を手に取る。',
+    },
+  },
+  'Cyberpunk Courier 2099': {
+    vi: {
+      title: 'Shipper Cyberpunk 2099',
+      synopsis: 'Màn rượt đuổi mô-tô bay tốc độ cao xuyên qua khu ổ chuột thẳng đứng của Neo-Osaka.',
+    },
+    ja: {
+      title: 'サイバーパンク配達人2099',
+      synopsis: 'ネオ大阪の垂直スラム街を駆け抜ける、超高速ホバーバイクの極秘配達アクション。',
+    },
+  },
+  'My Neighbor Is a Retired Dragon': {
+    vi: {
+      title: 'Hàng Xóm Tôi Là Rồng Về Hưu',
+      synopsis: 'Con Xích Long đáng sợ năm nào nay lại mê săn tem giảm giá 50% ở siêu thị.',
+    },
+    ja: {
+      title: '隣の住人は隠居ドラゴン',
+      synopsis: 'かつて世界を震わせた紅蓮の竜が、スーパーの半額シール集めに夢中になる日常コメディ。',
+    },
+  },
+  'Abyssal Diver’s Logbook': {
+    vi: {
+      title: 'Nhật Ký Thợ Lặn Vực Thẳm',
+      synopsis: 'Máy định vị thủy âm ghi nhận tiếng gõ đều đặn từ bên ngoài vỏ tàu lặn ở độ sâu 4.000 mét.',
+    },
+    ja: {
+      title: '深海潜水士の日誌',
+      synopsis: '水深4,000メートル、潜水艇の船体の外から規則的なノック音がソナーに響く。',
+    },
+  },
+  'Bento Wars: High School Culinary Club': {
+    vi: {
+      title: 'Đại Chiến Bento: CLB Ẩm Thực Trung Học',
+      synopsis: 'Giải vô địch hộp cơm trưa cấp vùng bước vào 10 phút cuối đầy kịch tính.',
+    },
+    ja: {
+      title: '弁当戦線：高校料理部',
+      synopsis: '地区お弁当選手権、残り10分で巻き起こる白熱の卵焼き対決！',
+    },
+  },
+  'Shadow Librarian of Alexandria': {
+    vi: {
+      title: 'Thủ Thư Bóng Tối Của Alexandria',
+      synopsis: 'Mọi cuốn sách từng bị thất lạc trên thế gian đều tái hiện trong thư khố ngầm bí ẩn.',
+    },
+    ja: {
+      title: 'アレクサンドリアの影の司書',
+      synopsis: '歴史から失われたすべての書物が現れる、秘密の地下書庫を守る司書の物語。',
+    },
+  },
+  'Drift King of Hakone Pass': {
+    vi: {
+      title: 'Vua Drift Đèo Hakone',
+      synopsis: 'Cơn mưa làm trơn trượt những khúc cua tay áo khi hai tay độ xe đối đầu nhau.',
+    },
+    ja: {
+      title: '箱根峠のドリフトキング',
+      synopsis: '雨に濡れた峠のヘアピンカーブで、二人のライバルチューナーが限界に挑む。',
+    },
+  },
+  'Letters from the Lighthouse Keeper': {
+    vi: {
+      title: 'Những Bức Thư Từ Người Gác Hải Đăng',
+      synopsis: 'Thị trấn đảo yên bình chuẩn bị đón lễ hội đông chí cùng những lá thư gửi ra khơi.',
+    },
+    ja: {
+      title: '灯台守からの手紙',
+      synopsis: '静かな島の町が冬至の祭りを迎える中、灯台守が綴る心温まる手紙の物語。',
+    },
+  },
+  'Necromancer’s Pet Bakery': {
+    vi: {
+      title: 'Tiệm Bánh Thú Cưng Của Tử Linh Sư',
+      synopsis: 'Hắc pháp sư về hưu nướng bánh phép thuật cho đàn mèo hoang ma quái.',
+    },
+    ja: {
+      title: '死霊術師のペットベーカリー',
+      synopsis: '引退した闇の魔術師が、幽霊の野良猫たちのために魔法のパンを焼くほのぼの物語。',
+    },
+  },
+  'Samurai of the Mars Colony': {
+    vi: {
+      title: 'Samurai Thuộc Địa Sao Hỏa',
+      synopsis: 'Kiếm thuật trong môi trường trọng lực thấp đan xen âm mưu chính trị của các tập đoàn trên Sao Hỏa.',
+    },
+    ja: {
+      title: '火星コロニーの侍',
+      synopsis: '低重力下の剣術と巨大企業のコロニー政治が交錯する、火星のSF時代劇。',
+    },
+  },
+  'Rainy Day Board Game Club': {
+    vi: {
+      title: 'CLB Board Game Ngày Mưa',
+      synopsis: 'Bốn học sinh hướng nội biến căn phòng kho bụi bặm thành thiên đường trò chơi bàn cờ.',
+    },
+    ja: {
+      title: '雨の日ボードゲーム部',
+      synopsis: '人見知りな4人の高校生が、埃まみれの倉庫を最高のボードゲーム楽園に変えていく。',
+    },
+  },
+  'The Clocktower Alchemist': {
+    vi: {
+      title: 'Nhà Giả Kim Tháp Đồng Hồ',
+      synopsis: 'Mỗi nửa đêm, thời gian khắp kinh đô lại đóng băng đúng 60 giây.',
+    },
+    ja: {
+      title: '時計塔の錬金術師',
+      synopsis: '毎晩午前零時、王都の時間が正確に60秒間だけ凍りつく謎を追う錬金術ファンタジー。',
+    },
+  },
+  'Valkyrie of the Skating Rink': {
+    vi: {
+      title: 'Nữ Thần Sân Băng',
+      synopsis: 'Bài thi tái xuất tại Chung kết Grand Prix khiến toàn bộ ban giám khảo sững sờ.',
+    },
+    ja: {
+      title: '氷上のヴァルキリー',
+      synopsis: 'グランプリファイナルで見せた奇跡の復活演技が、審査員と観客を圧倒する。',
+    },
+  },
+  'Neon Samurai Sketchbook': {
+    vi: {
+      title: 'Sổ Phác Thảo Samurai Neon',
+      synopsis: 'Tuyển tập truyện indie về những lãng khách cyber-ronin bước đi giữa siêu đô thị mưa đêm.',
+    },
+    ja: {
+      title: 'ネオン侍スケッチブック',
+      synopsis: '雨に濡れた巨大都市を彷徨う孤独なサイバー浪人たちを描くインディーズ短編集。',
+    },
+  },
+  'Coffee Shop at the End of the Galaxy': {
+    vi: {
+      title: 'Quán Cà Phê Nơi Tận Cùng Ngân Hà',
+      synopsis: 'Quán ăn ấm cúng trên tiểu hành tinh phục vụ tài xế liên sao và những chú robot đi lạc.',
+    },
+    ja: {
+      title: '銀河の果ての喫茶店',
+      synopsis: '星間トラック運転手や迷子のロボットたちが立ち寄る、小惑星の小さな喫茶店。',
+    },
+  },
+  'The Cat Who Stole the Moon': {
+    vi: {
+      title: 'Chú Mèo Đánh Cắp Mặt Trăng',
+      synopsis: 'Một chú mèo hoang vô tình nuốt phải mảnh vỡ của ngôi sao băng rơi xuống.',
+    },
+    ja: {
+      title: '月を盗んだ猫',
+      synopsis: '一匹のハチワレ野良猫が、落ちてきた星のかけらをうっかり飲み込んでしまう。',
+    },
+  },
+  'Saigon Rooftop Ghosts': {
+    vi: {
+      title: 'Những Bóng Ma Sân Thượng Sài Gòn',
+      synopsis: 'Những câu chuyện buổi tối ấm áp về các linh hồn thân thiện canh giữ khu chung cư cũ.',
+    },
+    ja: {
+      title: 'サイゴン屋上のやさしい幽霊たち',
+      synopsis: '古いアパートの屋上から街を見守る、ちょっとお節介で温かい幽霊たちの夜の物語。',
+    },
+  },
+  'Pixel Knight’s Respawn': {
+    vi: {
+      title: 'Sự Hồi Sinh Của Hiệp Sĩ Pixel',
+      synopsis: 'Một NPC 8-bit nhận ra mình có thể bước ra khỏi ranh giới của băng game.',
+    },
+    ja: {
+      title: 'ドット騎士のリスポーン',
+      synopsis: '8ビットゲームのNPCが、カセットの境界線を越えて外の世界へ歩み出せることに気づく。',
+    },
+  },
+  'Origami Swordsman': {
+    vi: {
+      title: 'Kiếm Sĩ Gấp Giấy Origami',
+      synopsis: 'Một chiến binh gấp những vũ khí sắc bén từ giấy washi tẩm ma thuật.',
+    },
+    ja: {
+      title: '折紙剣士',
+      synopsis: '魔法の和紙から鋭い武器を折り出して戦う、異色の和風剣劇アクション。',
+    },
+  },
+  'Subway Symphony': {
+    vi: {
+      title: 'Bản Giao Hưởng Tàu Điện Ngầm',
+      synopsis: 'Hai hành khách trao đổi những giai điệu qua chiếc tai nghe có dây bị nứt.',
+    },
+    ja: {
+      title: '地下鉄シンフォニー',
+      synopsis: '通勤電車で出会った二人が、ひび割れた有線イヤホン越しに旋律を交わす恋物語。',
+    },
+  },
+  'Botanist of the Ruined Tower': {
+    vi: {
+      title: 'Nhà Thực Vật Học Của Tòa Tháp Đổ Nát',
+      synopsis: 'Hành trình phục hồi các loài thực vật bị lãng quên bên trong tòa nhà chọc trời phủ đầy cây xanh.',
+    },
+    ja: {
+      title: '廃塔の植物学者',
+      synopsis: '自然に飲み込まれた超高層ビルの中で、失われた植物たちを再生させていく静かな旅。',
+    },
+  },
+  'Frieren: Beyond Frost’s Edge': {
+    vi: {
+      title: 'Frieren: Bên Kia Bờ Sương Giá',
+      synopsis: 'Nữ pháp sư yêu tinh hành trình về phương Bắc để thấu hiểu hơi ấm mong manh của ký ức con người.',
+    },
+    ja: {
+      title: '葬送のフリーレン：凍土の彼方へ',
+      synopsis: 'エルフの魔法使いが、人の儚い記憶の温もりを知るため北の大地へと旅を続ける。',
+    },
+  },
+  'Dandadan: Astral Turbo': {
+    vi: {
+      title: 'Dandadan: Gia Tốc Linh Giới',
+      synopsis: 'Ma quỷ và người ngoài hành tinh đụng độ khi hai học sinh trung học cá cược chứng minh thế giới siêu nhiên.',
+    },
+    ja: {
+      title: 'ダンダダン：星幽ターボ',
+      synopsis: '幽霊と宇宙人の存在を賭けた二人の高校生が、規格外のオカルトバトルに巻き込まれる！',
+    },
+  },
+  'Blue Box: Winter Nationals': {
+    vi: {
+      title: 'Chiếc Hộp Xanh: Giải Toàn Quốc Mùa Đông',
+      synopsis: 'Ước mơ cầu lông và bóng rổ đan xen nhau trong nhà thi đấu buổi sáng sớm.',
+    },
+    ja: {
+      title: 'アオのハコ：冬の全国大会',
+      synopsis: '早朝の体育館で交差する、バドミントンとバスケットボールへの真っ直ぐな青春と恋。',
+    },
+  },
+  'Sakamoto’s Corner Store': {
+    vi: {
+      title: 'Tiệm Tạp Hóa Của Sakamoto',
+      synopsis: 'Sát thủ huyền thoại đã giải nghệ bảo vệ tiệm tạp hóa gia đình bình yên của mình.',
+    },
+    ja: {
+      title: '坂本商店の日常',
+      synopsis: '伝説の元殺し屋が、愛する家族と平和な個人商店を守るため再び立ち上がる！',
+    },
+  },
+  'Witch Hat: Silver Solstice': {
+    vi: {
+      title: 'Mũ Phù Thủy: Đông Chí Bạc',
+      synopsis: 'Bí mật về cách phép thuật thực sự vận hành thay đổi vận mệnh của cô thợ may trẻ mãi mãi.',
+    },
+    ja: {
+      title: 'とんがり帽子のアトリエ：銀の冬至',
+      synopsis: '魔法の本当の仕組みを知ってしまった仕立て屋の少女の運命が大きく動き出す。',
+    },
+  },
+  'Orb: Movements of the Heavens': {
+    vi: {
+      title: 'Địa Cầu: Chuyển Động Của Bầu Trời',
+      synopsis: 'Các học giả thế kỷ 15 đánh cược cả mạng sống để chứng minh Trái Đất quay quanh Mặt Trời.',
+    },
+    ja: {
+      title: 'チ。―地球の運動について―',
+      synopsis: '15世紀の学者たちが、地球が太陽の周りを回るという真理のため命を懸けて挑む。',
+    },
+  },
+  'Medalist on Thin Ice': {
+    vi: {
+      title: 'Nhà Vô Địch Trên Mặt Băng Mỏng',
+      synopsis: 'Huấn luyện viên lận đận và cô bé trượt băng bắt đầu muộn cùng nhau theo đuổi huy chương vàng Olympic.',
+    },
+    ja: {
+      title: 'メダリスト：薄氷の挑戦',
+      synopsis: '挫折したコーチと遅咲きの少女が、二人三脚でオリンピックの金メダルを目指す。',
+    },
+  },
+  'Dungeon Meshi: Feast of Legends': {
+    vi: {
+      title: 'Mỹ Vị Hầm Ngục: Bữa Tiệc Huyền Thoại',
+      synopsis: 'Để cứu đồng đội khỏi rồng đỏ, nhóm mạo hiểm giả cháy túi quyết định nấu ăn từ chính quái vật hầm ngục.',
+    },
+    ja: {
+      title: 'ダンジョン飯：伝説の饗宴',
+      synopsis: 'レッドドラゴンに食べられた仲間を救うため、一文無しの冒険者たちが魔物を調理して進む！',
+    },
+  },
+  'Clockwork Fox of Kyoto': {
+    vi: {
+      title: 'Cáo Máy Của Kyoto',
+      synopsis: 'Chú cáo cơ khí giúp nữ vu đền thờ sửa chữa những cổ vật bị lãng quên.',
+    },
+    ja: {
+      title: '京都の絡繰狐',
+      synopsis: '機械仕掛けの狐が、神社の巫女とともに忘れられた古道具を修復していく和風ミステリー。',
+    },
+  },
+  'Starship Mechanic’s Day Off': {
+    vi: {
+      title: 'Ngày Nghỉ Của Thợ Máy Phi Thuyền',
+      synopsis: 'Sửa động cơ bước nhảy thì dễ; sống sót qua một kỳ nghỉ phép yên bình mới khó.',
+    },
+    ja: {
+      title: '宇宙船整備士の休日',
+      synopsis: 'ワープドライブの修理は簡単だが、平和な休暇を過ごすのはそれよりずっと難しい。',
+    },
+  },
+  'Tea House Above the Clouds': {
+    vi: {
+      title: 'Trà Quán Trên Tầng Mây',
+      synopsis: 'Lữ khách leo 10.000 bậc đá để thưởng thức tách trà hé lộ một ký ức tương lai.',
+    },
+    ja: {
+      title: '雲の上の茶館',
+      synopsis: '未来の記憶を一つだけ映し出すお茶を求め、旅人たちは一万段の石段を登る。',
+    },
+  },
+  'Phantom Vinyl Collector': {
+    vi: {
+      title: 'Người Sưu Tầm Đĩa Than Bóng Ma',
+      synopsis: 'Săn tìm những đĩa nhạc jazz bị nguyền rủa trong các cửa tiệm ngầm ở Shimokitazawa.',
+    },
+    ja: {
+      title: '下北沢の幻レコード収集家',
+      synopsis: '下北沢の地下ショップに眠る、呪われたジャズのレコードを追うオカルト音楽譚。',
+    },
+  },
+  'Alchemist’s Greenhouse': {
+    vi: {
+      title: 'Nhà Kính Của Nhà Giả Kim',
+      synopsis: 'Trồng những loài thảo mộc phát sáng trong khu nhà kính thời Victoria.',
+    },
+    ja: {
+      title: '錬金術師の温室',
+      synopsis: 'ヴィクトリア朝のガラス温室で、光り輝く不思議な薬草を育てるロマンスファンタジー。',
+    },
+  },
+  'Sniper in the Snowfield': {
+    vi: {
+      title: 'Xạ Thủ Giữa Cánh Đồng Tuyết',
+      synopsis: 'Cuộc đấu trí tĩnh lặng giữa mùa đông của hai trinh sát huyền thoại vùng lãnh nguyên phương Bắc.',
+    },
+    ja: {
+      title: '雪原の狙撃手',
+      synopsis: '極寒のツンドラで繰り広げられる、二人の伝説的斥候による静かな狙撃戦。',
+    },
+  },
+  'Bakery of Lost Letters': {
+    vi: {
+      title: 'Tiệm Bánh Của Những Lá Thư Thất Lạc',
+      synopsis: 'Những tấm bưu thiếp chưa từng được gửi từ thập niên 1980 tìm đường về tiệm bánh nhỏ trong khu phố.',
+    },
+    ja: {
+      title: '迷子の手紙のパン屋さん',
+      synopsis: '1980年代に届かなかった絵葉書が、街角の小さなパン屋に次々と舞い込んでくる。',
+    },
+  },
+  'Mecha Fisherman 3000': {
+    vi: {
+      title: 'Ngư Dân Robot 3000',
+      synopsis: 'Điều khiển robot khổng lồ cao 30 mét chỉ để câu cá ngừ cơ khí siêu to.',
+    },
+    ja: {
+      title: 'メカ漁師3000',
+      synopsis: '全長30メートルの巨大ロボットを操縦するのは、巨大サイバーマグロを釣るためだけ！',
+    },
+  },
 };
+
+function getLocalizedTitle(manga) {
+  if (!manga) return '';
+  if (state.uiLang === 'en') return manga.title;
+  const entry = MANGA_LOCALIZED[manga.title];
+  return (entry && entry[state.uiLang] && entry[state.uiLang].title) || manga.title;
+}
+
+function getLocalizedSynopsis(manga) {
+  if (!manga) return t('noSynopsis');
+  if (state.uiLang === 'en') return manga.synopsis || t('noSynopsis');
+  const entry = MANGA_LOCALIZED[manga.title];
+  return (entry && entry[state.uiLang] && entry[state.uiLang].synopsis) || manga.synopsis || t('noSynopsis');
+}
+
+function getLocalizedTag(tag) {
+  if (state.uiLang === 'en') return tag;
+  const entry = TAG_I18N[tag];
+  return (entry && entry[state.uiLang]) || tag;
+}
+
+function formatChapterLabel(chapter) {
+  if (state.uiLang === 'en') return chapter;
+  const match = chapter.match(/^Ch\.\s*(\d+)\s*-\s*(.+)$/);
+  if (!match) return chapter;
+  const [, num, sub] = match;
+  if (state.uiLang === 'ja') return `第${num}話 - ${sub}`;
+  if (state.uiLang === 'vi') return `Chương ${num} - ${sub}`;
+  return chapter;
+}
 
 function formatRelativeTime(enTime) {
   if (state.uiLang === 'en') return enTime;
@@ -544,6 +1027,9 @@ function applyUiLanguage(lang) {
 
   renderHeroSlide();
   renderLatestUpdates();
+  renderCoverCarousel('selfPublishedTrack', SELF_PUBLISHED);
+  renderCoverCarousel('seasonalTrack', SEASONAL_TITLES);
+  renderCoverCarousel('recentlyAddedTrack', RECENTLY_ADDED);
 }
 
 function saveLibrary() {
@@ -589,9 +1075,8 @@ function renderHeroDots() {
 
 function renderHeroSlide() {
   const item = POPULAR_TITLES[state.heroIndex];
-  const loc = (HERO_LOCALIZED[item.id] && HERO_LOCALIZED[item.id][state.uiLang]) || null;
-  const displayTitle = loc ? loc.title : item.title;
-  const displaySynopsis = loc ? loc.synopsis : item.synopsis;
+  const displayTitle = getLocalizedTitle(item);
+  const displaySynopsis = getLocalizedSynopsis(item);
   const slideEl = document.getElementById('heroSlide');
   const backdropEl = document.getElementById('heroBackdrop');
 
@@ -615,7 +1100,7 @@ function renderHeroSlide() {
             : tag === 'AWARD WINNING'
               ? 'tag-pill tag-accent'
               : 'tag-pill';
-        return `<span class="${cls}">${tag}</span>`;
+        return `<span class="${cls}">${escapeXml(getLocalizedTag(tag))}</span>`;
       })
       .join('');
 
@@ -660,14 +1145,16 @@ function renderLatestUpdates() {
     const itemsHtml = slice
       .map((item) => {
         const flagClass = `lang-${item.lang.toLowerCase()}`;
+        const displayTitle = getLocalizedTitle(item);
+        const displayChapter = formatChapterLabel(item.chapter);
         return `
           <article class="update-item" data-manga-title="${escapeXml(item.title)}">
-            <img class="update-thumb" src="${item.cover}" alt="${escapeXml(item.title)}" loading="lazy" />
+            <img class="update-thumb" src="${item.cover}" alt="${escapeXml(displayTitle)}" loading="lazy" />
             <div class="update-meta">
-              <div class="update-manga-title" title="${escapeXml(item.title)}">${escapeXml(item.title)}</div>
+              <div class="update-manga-title" title="${escapeXml(displayTitle)}">${escapeXml(displayTitle)}</div>
               <div class="update-chapter-row">
                 <span class="lang-flag ${flagClass}">${item.lang}</span>
-                <span class="update-chapter-text" title="${escapeXml(item.chapter)}">${escapeXml(item.chapter)}</span>
+                <span class="update-chapter-text" title="${escapeXml(displayChapter)}">${escapeXml(displayChapter)}</span>
               </div>
               <div class="update-footer-row">
                 <span class="update-group" title="${escapeXml(item.group)}">
@@ -703,17 +1190,18 @@ function renderLatestUpdates() {
 function renderCoverCarousel(containerId, items) {
   const track = document.getElementById(containerId);
   track.innerHTML = items
-    .map(
-      (item) => `
+    .map((item) => {
+      const displayTitle = getLocalizedTitle(item);
+      return `
       <article class="cover-card" data-manga-title="${escapeXml(item.title)}" tabindex="0" role="button">
         <div class="cover-card-img-wrap">
-          <img class="cover-card-img" src="${item.cover}" alt="${escapeXml(item.title)}" loading="lazy" />
+          <img class="cover-card-img" src="${item.cover}" alt="${escapeXml(displayTitle)}" loading="lazy" />
           <span class="cover-card-badge">${item.lang}</span>
         </div>
-        <div class="cover-card-title" title="${escapeXml(item.title)}">${escapeXml(item.title)}</div>
+        <div class="cover-card-title" title="${escapeXml(displayTitle)}">${escapeXml(displayTitle)}</div>
       </article>
-    `
-    )
+    `;
+    })
     .join('');
 
   track.querySelectorAll('.cover-card').forEach((card) => {
@@ -739,11 +1227,10 @@ const modalBody = document.getElementById('modalBody');
 
 function openMangaModal(manga) {
   const isSaved = state.library.includes(manga.title);
-  const loc = (HERO_LOCALIZED[manga.id] && HERO_LOCALIZED[manga.id][state.uiLang]) || null;
-  const displayTitle = loc ? loc.title : manga.title;
-  const displaySynopsis = loc ? loc.synopsis : manga.synopsis || t('noSynopsis');
+  const displayTitle = getLocalizedTitle(manga);
+  const displaySynopsis = getLocalizedSynopsis(manga);
   const tagsHtml = (manga.tags || ['MANGA'])
-    .map((tTag) => `<span class="tag-pill">${escapeXml(tTag)}</span>`)
+    .map((tTag) => `<span class="tag-pill">${escapeXml(getLocalizedTag(tTag))}</span>`)
     .join('');
 
   modalBody.innerHTML = `
@@ -800,9 +1287,9 @@ function openLibraryModal() {
               .map(
                 (m) => `
               <div class="library-row">
-                <img src="${m.cover}" alt="${escapeXml(m.title)}" />
+                <img src="${m.cover}" alt="${escapeXml(getLocalizedTitle(m))}" />
                 <div class="library-row-info">
-                  <div class="update-manga-title">${escapeXml(m.title)}</div>
+                  <div class="update-manga-title">${escapeXml(getLocalizedTitle(m))}</div>
                   <div class="search-result-meta">${escapeXml(m.author || '')} · ★ ${m.rating}</div>
                 </div>
                 <button class="btn-secondary" data-remove-title="${escapeXml(m.title)}">${t('removeBtn')}</button>
@@ -846,8 +1333,9 @@ function setupSearch() {
     const matches = ALL_MANGA.filter(
       (m) =>
         m.title.toLowerCase().includes(q) ||
+        getLocalizedTitle(m).toLowerCase().includes(q) ||
         (m.author && m.author.toLowerCase().includes(q)) ||
-        (m.tags && m.tags.some((t) => t.toLowerCase().includes(q)))
+        (m.tags && m.tags.some((tg) => tg.toLowerCase().includes(q) || getLocalizedTag(tg).toLowerCase().includes(q)))
     ).slice(0, 6);
 
     if (!matches.length) {
@@ -857,9 +1345,9 @@ function setupSearch() {
         .map(
           (m) => `
           <button class="search-result-item" data-search-title="${escapeXml(m.title)}">
-            <img class="search-result-thumb" src="${m.cover}" alt="${escapeXml(m.title)}" />
+            <img class="search-result-thumb" src="${m.cover}" alt="${escapeXml(getLocalizedTitle(m))}" />
             <div>
-              <div class="search-result-title">${escapeXml(m.title)}</div>
+              <div class="search-result-title">${escapeXml(getLocalizedTitle(m))}</div>
               <div class="search-result-meta">${escapeXml(m.author || 'MangaDex')} · ★ ${m.rating || '8.8'}</div>
             </div>
           </button>
@@ -1057,9 +1545,6 @@ document.addEventListener('DOMContentLoaded', () => {
   renderHeroDots();
   applyUiLanguage(state.uiLang);
   resetHeroAutoplay();
-  renderCoverCarousel('selfPublishedTrack', SELF_PUBLISHED);
-  renderCoverCarousel('seasonalTrack', SEASONAL_TITLES);
-  renderCoverCarousel('recentlyAddedTrack', RECENTLY_ADDED);
   setupSearch();
   setupInteractions();
 });
